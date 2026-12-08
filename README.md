@@ -3,6 +3,7 @@ Archivos para crear plataforma escolar de ajedrez.
 
 Qué incluye
     • App del alumnado: lecciones desde cero, ejercicios de táctica, «Mi camino» con diploma final, partidas contra la máquina y online, torneos, clasificación, estudios y análisis de partidas. 
+    • Código Jaque: juego de pensamiento computacional (programar las piezas con bloques), integrado en la app, con progreso guardado y salón de la fama por clases.
     • App del profesorado: alta del alumnado con usuario y clave, PDF de claves para imprimir, torneos (arena, suizo y todos contra todos), salón de la fama, tareas y fichas, y grupo Club con su profesorado. 
 Cómo funciona
     • Cada centro tiene su propia copia, en sus propias cuentas gratuitas de Firebase (Google) y GitHub. Ningún dato del alumnado pasa por otro centro. 
